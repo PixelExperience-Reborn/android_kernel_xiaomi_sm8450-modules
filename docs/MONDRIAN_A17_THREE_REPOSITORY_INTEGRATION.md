@@ -9,7 +9,7 @@ reference **only**; no Lineage driver, DTS or ROM base is selected.
 
 | Source | Pinned revision |
 | --- | --- |
-| Kernel: `PixelExperience-Reborn/android_kernel_xiaomi_sm8450` | `641c9a89fbed85acc90a111db34b01c0d21ead7f` |
+| Kernel: `PixelExperience-Reborn/android_kernel_xiaomi_sm8450` | `688375810a7cce75ed52f020843de51ad14b4190` |
 | Modules: `PixelExperience-Reborn/android_kernel_xiaomi_sm8450-modules` | current active bringup PR head, recorded by the CI run |
 | Devicetrees: `PixelExperience-Reborn/android_kernel_xiaomi_sm8450-devicetrees` | `547c333c5193570dc9731035f004e8c711be0c09` |
 | Xiaomi original kernel DT: `MiCode/kernel_devicetree` | `34e6cc7d832ed9c655b9d79bc3ffe1d625146b7c` |
